@@ -315,7 +315,7 @@ raise `stream_interval` so fewer deltas cross the wire.
 
 ## Requirements
 
-Python 3.11+, Reflex 0.10.0+ (Reflex 0.10 itself requires Python 3.11 or newer).
+Python 3.11+, Reflex 0.12.0+ (Reflex 0.10+ requires Python 3.11 or newer).
 
 ## Development
 
@@ -339,7 +339,7 @@ GitHub Actions run on every push and pull request to `develop` and `main`:
 2. Tag the merge commit and push the tag:
 
    ```bash
-   git tag v0.2.0 && git push origin v0.2.0
+   git tag v0.3.0 && git push origin v0.3.0
    ```
 
 The **Release** workflow re-runs quality and security checks, verifies that the

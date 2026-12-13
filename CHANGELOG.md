@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 — 2026-12-13
+
+### Changed
+
+* Require **Reflex 0.12.0** or newer (was 0.10.0).
+* Refresh locked development and demo dependencies (`uv.lock`, demo `requirements.txt`, and `reflex.lock`).
+
+No changes to the public Python API: existing apps only need to upgrade Reflex.
+
 ## 0.2.0 — 2026-10-24
 
 ### Changed
